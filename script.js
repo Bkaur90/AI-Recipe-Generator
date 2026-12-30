@@ -2,7 +2,7 @@ function displayRecipe(response) {
   new Typewriter(".recipe-container", {
     strings: response.data.answer,
     autoStart: true,
-    delay: 5,
+    delay: 2,
     cursor: "",
   });
 }
